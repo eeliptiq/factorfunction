@@ -17,4 +17,5 @@ by analytic continuation:
 Open Problems:
 
 Considering all partial sums, is there a maximum absolute value, or do the absolute values grow arbitrarily large?
+
 Considering all partial sums, are there infinitely many positive AND negative partial sums?
