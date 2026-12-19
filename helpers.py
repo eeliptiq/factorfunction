@@ -44,3 +44,15 @@ def pritchard(limit):
 
     newprimes = [i for i in range(2, len(members)) if members[i]]
     return sorted(primes + newprimes)
+
+def pcount(k: int, primes: [int]) -> int:
+    if k < 2:
+        return 0
+    odd = False
+    for p in primes:
+        if k % p == 0:
+            odd = not odd
+        if k % (p**2) == 0:
+            return 0
+    if odd: return 1
+    if not odd: return -1
