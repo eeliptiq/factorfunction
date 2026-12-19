@@ -16,23 +16,13 @@ def int_coord(x: int, y: int, size: int) -> int | None:
         return None
     return y*size + x + 1
 
-def pcount(k: int) -> int:
-    odd = False
-    for p in primes:
-        if k % p == 0:
-            odd = not odd
-        if k % (p**2) == 0:
-            return 0
-    if odd: return 1
-    if not odd: return -1
-
 arr = None
 
 for y in range(size):
     new_row = []
     for x in range(size):
         k = int_coord(y, x, size)
-        new_row.append([pcount(k)])
+        new_row.append([helpers.pcount(k, primes)])
     if arr is not None:
         arr = np.append(arr, new_row, axis=1)
     else:
