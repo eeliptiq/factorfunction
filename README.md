@@ -1,4 +1,4 @@
-requirements: seaborn
+requirements: seaborn, numpy
 
 the function in question: for a positive integer n:
 f(1) = 0,
