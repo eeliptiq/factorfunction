@@ -15,7 +15,7 @@ def omega(n, prime_set):
             break
     return sorted(factor_category)
 
-limit = 2**30
+limit = 2**22
 primes = pritchard(limit)
 
 factor_cats = []
